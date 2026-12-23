@@ -286,11 +286,13 @@ kubectl get endpointslices -n cka-practice \
   -l kubernetes.io/service-name=nginx-service
 ```
 
-The Service received ClusterIP `10.110.2.65` and five backend endpoints. The master returned `HTTP/1.1 200 OK` when tested with:
+The Service received ClusterIP `10.97.126.185` and five backend endpoints. The master returned `HTTP/1.1 200 OK` when tested with:
 
 ```bash
-curl -I http://10.110.2.65
+curl -I http://10.97.126.185
 ```
+<img width="1319" height="825" alt="image" src="https://github.com/user-attachments/assets/248e1da0-97a9-4fb0-ac43-721ac0c4fa2a" />
+
 
 We also verified DNS from a temporary Pod:
 
