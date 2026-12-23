@@ -41,6 +41,8 @@ Windows host (192.168.1.2)
 Create one Ubuntu VM for the control plane and five for workers. Our Hyper-V provisioning script copied an Ubuntu golden VHDX, attached a NoCloud cloud-init ISO, configured an SSH-key-only `devops` account and connected each VM to a switch named `External`.
 
 Suggested lab resources: 4 vCPUs/8 GB RAM for the control plane and 2 vCPUs/4 GB RAM per worker, subject to your host capacity. Ensure all six machines have **unique hostnames, MAC addresses and VM identities**.
+<img width="975" height="423" alt="image" src="https://github.com/user-attachments/assets/8319d67e-2960-4989-ad15-91303d8d3041" />
+
 
 For each VM, verify:
 
