@@ -378,6 +378,9 @@ curl.exe -I http://192.168.1.200
 
 The host used `vEthernet (External)` with source address `192.168.1.2`. The test reported `TcpTestSucceeded : True` and Nginx returned `HTTP/1.1 200 OK` (nginx/1.30.9). The browser URL is **http://192.168.1.200**.
 
+<img width="1114" height="383" alt="image" src="https://github.com/user-attachments/assets/74b8a567-04ad-4001-b483-9d63c6f2bd28" />
+
+
 ### Why this works
 
 MetalLB Layer 2 mode announces the external Service IP using ARP on the local network. A selected speaker node receives traffic for that virtual IP, and Kubernetes Service routing sends it to an Nginx backend Pod. Flannel provides the cross-node Pod network. No router internet port forwarding was configured, and the external IP is **LAN-accessible**, not a public internet endpoint.
@@ -402,6 +405,7 @@ kubectl get svc nginx-service -n cka-practice
 kubectl get endpointslices -n cka-practice -l kubernetes.io/service-name=nginx-service
 kubectl get servicel2statuses -n metallb-system
 ```
+<img width="1624" height="963" alt="image" src="https://github.com/user-attachments/assets/ede5a288-e5e4-470a-9fe3-e8177df9849a" />
 
 This is a **single-control-plane** learning cluster. A control-plane outage can interrupt administration; production designs should consider HA control planes, security controls, backups, monitoring, upgrade planning and suitable storage.
 
