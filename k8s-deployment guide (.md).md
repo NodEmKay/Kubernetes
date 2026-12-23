@@ -194,6 +194,8 @@ sudo kubeadm init \
 ```
 
 The command completed with `Your Kubernetes control-plane has initialized successfully!` and generated a worker join command. **Never publish a live join token or administrator kubeconfig.** If a token is exposed, revoke it and generate a new one.
+<img width="975" height="414" alt="image" src="https://github.com/user-attachments/assets/a1f1f470-56f1-4edc-a127-c922cf71c966" />
+
 
 Configure `kubectl` for the `devops` user:
 
