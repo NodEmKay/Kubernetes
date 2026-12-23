@@ -258,6 +258,8 @@ kubectl get nodes -o wide
 kubectl get pods -n kube-flannel -o wide
 kubectl get pods -n kube-system -o wide
 ```
+<img width="1571" height="653" alt="image" src="https://github.com/user-attachments/assets/73d7bdfc-2c99-4291-9ff7-ad50ceac9f66" />
+
 
 **Observed result:** all six nodes `Ready`, six Flannel Pods `1/1 Running`, six kube-proxy Pods running and two CoreDNS Pods running.
 
