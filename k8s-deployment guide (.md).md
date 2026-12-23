@@ -364,8 +364,9 @@ kubectl patch svc nginx-service -n cka-practice \
   -p '{"spec":{"type":"LoadBalancer","allocateLoadBalancerNodePorts":false}}'
 kubectl get svc nginx-service -n cka-practice
 ```
+<img width="1115" height="142" alt="image" src="https://github.com/user-attachments/assets/33d0a5cd-49ab-4be6-b919-b881e739a77f" />
 
-**Observed:** `nginx-service` became type `LoadBalancer`, retained ClusterIP `10.110.2.65`, and received external IP `192.168.1.200` on TCP port 80.
+**Observed:** `nginx-service` became type `LoadBalancer`, retained ClusterIP `10.97.126.185`, and received external IP `192.168.1.200` on TCP port 80.
 
 ### Validate from Windows PowerShell
 
@@ -373,6 +374,7 @@ kubectl get svc nginx-service -n cka-practice
 Test-NetConnection 192.168.1.200 -Port 80
 curl.exe -I http://192.168.1.200
 ```
+<img width="801" height="502" alt="image" src="https://github.com/user-attachments/assets/d4aeb6be-8545-4b00-bed4-23d5c42e7aeb" />
 
 The host used `vEthernet (External)` with source address `192.168.1.2`. The test reported `TcpTestSucceeded : True` and Nginx returned `HTTP/1.1 200 OK` (nginx/1.30.9). The browser URL is **http://192.168.1.200**.
 
