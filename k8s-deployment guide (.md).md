@@ -285,7 +285,6 @@ kubectl get svc -n cka-practice
 kubectl get endpointslices -n cka-practice \
   -l kubernetes.io/service-name=nginx-service
 ```
-<img width="1242" height="331" alt="image" src="https://github.com/user-attachments/assets/19960ecb-4dfc-4846-97ef-9ce85c01b6f4" />
 
 
 The Service received ClusterIP `10.97.126.185` and five backend endpoints. The master returned `HTTP/1.1 200 OK` when tested with:
