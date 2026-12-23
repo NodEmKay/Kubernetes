@@ -249,6 +249,7 @@ sudo kubeadm join 192.168.1.101:6443 \
   --token <REDACTED-TOKEN> \
   --discovery-token-ca-cert-hash sha256:<REDACTED-HASH>
 ```
+<img width="975" height="404" alt="image" src="https://github.com/user-attachments/assets/56d550d4-1c08-4163-a712-2f66a223ca17" />
 
 Use the actual freshly generated values, not the placeholders. We joined nodes one at a time and checked:
 
