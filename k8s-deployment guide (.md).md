@@ -319,6 +319,8 @@ kubectl apply -f https://raw.githubusercontent.com/metallb/metallb/v0.16.2/confi
 kubectl rollout status daemonset/speaker -n metallb-system --timeout=180s
 kubectl get pods -n metallb-system -o wide
 ```
+<img width="1371" height="885" alt="image" src="https://github.com/user-attachments/assets/0fbd6690-f981-4f41-97a2-e3e2ae8a1932" />
+
 
 All six speakers and the controller eventually reported `1/1 Running`. Brief initial `memberlist` Secret mount warnings cleared during startup.
 
