@@ -209,6 +209,8 @@ kubectl get nodes -o wide
 ```
 
 Initially, our control plane was `NotReady` because the Pod network was not installed yet.
+<img width="975" height="173" alt="image" src="https://github.com/user-attachments/assets/108c1d09-3329-47bc-9c4a-ab1694555628" />
+
 
 ## 6. Install Flannel Pod networking
 
