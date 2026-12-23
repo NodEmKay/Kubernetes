@@ -354,6 +354,8 @@ kubectl apply -f metallb-pool.yaml
 kubectl get ipaddresspools -n metallb-system
 kubectl get l2advertisements -n metallb-system
 ```
+<img width="1242" height="331" alt="image" src="https://github.com/user-attachments/assets/aadc744c-546a-4654-870e-1c99fa8016c3" />
+
 
 Change the existing Nginx Service without allocating NodePorts:
 
